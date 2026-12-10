@@ -1,6 +1,6 @@
 cask "kanary" do
-  version "4.4.6"
-  sha256 "43d1291a2fbe32cd10e5b46538421554ff7f8640395f77da3e684cad97d94000"
+  version "4.4.7"
+  sha256 "ede1aef46918db6444fe5e60323e52ff768ee51059af6e2324971f368d1c1e67"
 
   url "https://cdn.kanary.download/releases/Kanary-#{version}.zip"
   name "Kanary"
